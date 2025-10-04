@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>매장 찾기</title>
+    <link rel="icon" href="img/favicon.png">
+    <script src="./js/jquery-3.7.1.min.js"></script>
+    <script src="./js/london_list.js"></script>
+    <!-- <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" /> -->
+    <link rel="stylesheet" href="./css/reset.css">
+    <!-- <link rel="stylesheet" href="./css/menu.css"> -->
+    <link rel="stylesheet" href="./css/header_footer.css">
+    <link rel="stylesheet" href="./css/common.css">
+    <link rel="stylesheet" href="./css/location_map.css">
+    <link rel="stylesheet" href="./css/darkmode.css">
+    <script type="text/javascript" src="//dapi.kakao.com/v2/maps/sdk.js?appkey=5f142c4c49d6dee02d607d1019d29778"></script>
+    <!-- <link rel="stylesheet" href="./css/locationlist.css"> -->
+    <style>
+        /* body{
+            width: 100vw;
+            height: 100vh;
+        } */
+    </style>
+</head>
+<body>
+    <div id="darkmode_toggle"></div>
+    <header id="header"></header>
+<!-- 메인 -->
+    <main id="main" class="main">
+        <section class="side_banner side_banner_img">
+            <h2>Location</h2>
+        </section>
+
+        <section class="l_map">
+            <div class="l_map_wrap">
+                <div class="map_box">
+                    <div id="map"></div>
+                    <!-- <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12647.90403899746!2d126.986152!3d37.5791826!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357ca310cdba0e2b%3A0xe923dd83a93dacb9!2z65-w642Y67Kg7J206riA666k7KeA7JeEIOyViOq1reygkA!5e0!3m2!1sko!2skr!4v1719383950993!5m2!1sko!2skr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe> -->
+                </div>
+
+        <div class="london_list">
+            <!-- <h2>매장 안내</h2> -->
+
+            <ul id="locationList" class="location_box_wrap scrollbar"></ul>
+
+
+        </section>
+    </main>
+    <footer id="footer"></footer>
+
+    <script src="./js/commonHTML_import.js"></script>
+    <script src="./js/header_side.js"></script>
+    <script src="./js/top_btn.js"></script>
+    <script src="./js/visible.js"></script>
+    <script src="./js/utilmenu.js"></script>
+    <script src="./js/locationlist.js"></script>
+    <script src="./js/menu_pan.js"></script>
+</body>
+</html>
